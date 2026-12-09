@@ -8,8 +8,6 @@ git clone -b 17.0 https://github.com/ximi-mojito-test/android_vendor_xiaomi_moji
 
 git clone -b 17.0 https://github.com/ximi-mojito-test/android_vendor_xiaomi_sm6150-common --depth=1 vendor/xiaomi/sm6150-common
 
-git clone -b lineage-24.0-tweaked https://github.com/ximi-daisy/android_system_logging/ --depth=1 system/logging
-
 git clone -b lineage-24.0-tweaked https://github.com/ximi-daisy/android_bootable_recovery --depth=1 bootable/recovery
 
 git clone -b lineage-24.0-tweaked https://github.com/ximi-daisy/android_vendor_lineage --depth=1 vendor/lineage
